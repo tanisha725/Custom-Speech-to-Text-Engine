@@ -1,5 +1,7 @@
 # Speech-to-Text From Scratch: CNN + BiLSTM + CTC
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tanisha725/Custom-Speech-to-Text-Engine/blob/main/notebooks/speech_to_text.ipynb)
+
 A small end-to-end speech recognition pipeline written from scratch in PyTorch. It turns raw 16 kHz audio into
 log-Mel spectrograms, shortens the sequence with strided 1D convolutions, models it with a bidirectional LSTM, trains
 with **CTC loss**, and decodes with a hand-written **greedy CTC decoder**. It uses no pretrained weights and no
@@ -312,7 +314,8 @@ the original LibriSpeech text is uppercase.
 ## 15. Installation
 
 ```bash
-cd "Custom Speech-to-Text Engine"          # the project root
+git clone https://github.com/tanisha725/Custom-Speech-to-Text-Engine.git
+cd Custom-Speech-to-Text-Engine            # the project root
 python3 -m venv .venv
 source .venv/bin/activate                  # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -347,6 +350,10 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/speech_to_text.ipy
 ### Run the notebook on Google Colab
 
 The notebook is **self-contained**. It contains all the code, so it needs no other project files.
+
+**One click:** [Open the notebook in Colab](https://colab.research.google.com/github/tanisha725/Custom-Speech-to-Text-Engine/blob/main/notebooks/speech_to_text.ipynb), then choose **Runtime → Run all**.
+
+**Or upload it yourself:**
 
 1. Open [colab.research.google.com](https://colab.research.google.com) and choose **File → Upload notebook**.
 2. Select `notebooks/speech_to_text.ipynb`.
