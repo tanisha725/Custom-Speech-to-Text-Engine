@@ -1,0 +1,16 @@
+sample,utterance_id,ground_truth,prediction,exact_match
+1,2035-147960-0013,otto fuchs was the first one we met,otto fuchs was the first one we met,True
+2,2277-149874-0006,the walls of the rooms were discordantly papered,the walls of the rooms were discordantly papered,True
+3,2277-149874-0011,he seemed to be thinking of something else,he seemed to be thinking of something else,True
+4,2277-149874-0021,these vast buildings what were they,these vast buildings what were they,True
+5,2277-149896-0003,he also thought of his managerial position,he also thought of his managerial position,True
+6,2277-149896-0012,she had not been able to get away this morning,she had not been able to get away this morning,True
+7,2277-149896-0016,fortunately there was nothing from his wife either,fortunately there was nothing from his wife either,True
+8,2277-149896-0028,he put on his hat and looked around for his umbrella,he put on his hat and looked around for his umbrella,True
+9,2277-149896-0029,he would have some arrangement of this thing,he would have some arrangement of this thing,True
+10,2277-149896-0033,then he rang the bell no answer,then he rang the bell no answer,True
+11,2277-149897-0001,he could hardly realise how it had all come about,he could hardly realise how it had all come about,True
+12,2277-149897-0008,any answer i guess not,any answer i guess not,True
+13,2277-149897-0024,it seemed as if his family troubles were just beginning,it seemed as if his family troubles were just beginning,True
+14,2277-149897-0030,he did not go within a block of the house,he did not go within a block of the house,True
+15,2277-149897-0037,if he didn't go and see them they would sue him promptly,if he didn't go and see them they would sue him promptly,True

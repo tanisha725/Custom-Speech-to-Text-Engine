@@ -1,0 +1,12 @@
+# Core
+torch>=2.1
+torchaudio>=2.1        # Mel-spectrogram transform (and resampling if ever needed)
+soundfile>=0.12        # reads the LibriSpeech FLAC files
+numpy>=1.24
+certifi                # CA certificates for the HTTPS dataset download
+matplotlib>=3.7        # loss curve and spectrogram plots
+
+# Notebook
+notebook
+nbconvert
+ipykernel

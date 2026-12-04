@@ -1,0 +1,19 @@
+Device: cpu | samples: 15 | parameters: 3,075,101
+Padded feature batch: (15, 302, 80)  [batch, max_frames, n_mels]
+Feature lengths: [268, 275, 247, 299, 285, 250, 279, 291, 261, 285, 276, 289, 294, 256, 302]
+CTC input lengths (after x4 downsampling): [67, 69, 62, 75, 72, 63, 70, 73, 66, 72, 69, 73, 74, 64, 76]
+Target lengths: [35, 48, 42, 35, 42, 46, 50, 52, 44, 31, 49, 22, 55, 41, 56]
+Epoch    1 | CTC loss   4.4160 | exact matches  0/15 |    0.1s
+Epoch   25 | CTC loss   2.8801 | exact matches  0/15 |    2.3s
+Epoch   50 | CTC loss   2.7304 | exact matches  0/15 |    4.6s
+Epoch   75 | CTC loss   2.5144 | exact matches  0/15 |    6.9s
+Epoch  100 | CTC loss   2.0705 | exact matches  0/15 |    9.2s
+Epoch  125 | CTC loss   1.4373 | exact matches  0/15 |   11.5s
+Epoch  150 | CTC loss   0.6778 | exact matches  0/15 |   13.8s
+Epoch  175 | CTC loss   0.2588 | exact matches  4/15 |   16.1s
+Epoch  200 | CTC loss   0.1010 | exact matches 12/15 |   18.4s
+Epoch  225 | CTC loss   0.0488 | exact matches 14/15 |   20.7s
+Epoch  250 | CTC loss   0.0287 | exact matches 14/15 |   22.9s
+Epoch  260 | CTC loss   0.0240 | exact matches 15/15 |   23.9s
+Stopping: updated model reproduces all transcripts exactly (eval CTC loss 0.0236 < 0.05).
+Initial loss: 4.4160 | Final loss: 0.0240 | epochs run: 260

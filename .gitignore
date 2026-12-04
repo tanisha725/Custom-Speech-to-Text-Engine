@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Downloaded audio (re-create with: python -m src.data_loader)
+data/librispeech_subset/
+
+# Model checkpoint (re-create with: python -m src.train)
+outputs/checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

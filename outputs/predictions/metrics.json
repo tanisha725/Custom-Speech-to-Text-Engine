@@ -1,0 +1,10 @@
+{
+  "num_samples": 15,
+  "exact_match_count": 15,
+  "exact_match_accuracy": 1.0,
+  "character_error_rate": 0.0,
+  "ctc_loss_eval": 0.02357553318142891,
+  "initial_train_loss": 4.4159955978393555,
+  "final_train_loss": 0.023982955142855644,
+  "epochs_run": 260
+}
